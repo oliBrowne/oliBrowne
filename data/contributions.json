@@ -1,14 +1,14 @@
 {
   "username": "oliBrowne",
   "source": "https://github.com/users/oliBrowne/contributions",
-  "fetched_on": "2026-11-24",
+  "fetched_on": "2026-11-25",
   "range": {
     "start": "2025-11-23",
-    "end": "2026-11-24"
+    "end": "2026-11-25"
   },
-  "total_contributions": 3690,
-  "active_days": 92,
-  "longest_streak": 59,
+  "total_contributions": 3712,
+  "active_days": 93,
+  "longest_streak": 60,
   "days": [
     {
       "date": "2025-11-23",
@@ -1842,7 +1842,12 @@
     },
     {
       "date": "2026-11-24",
-      "count": 2,
+      "count": 9,
+      "level": 1
+    },
+    {
+      "date": "2026-11-25",
+      "count": 15,
       "level": 1
     }
   ]
